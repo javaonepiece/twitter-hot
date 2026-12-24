@@ -1,0 +1,9 @@
+config.json
+pending.json
+ai_summaries.json
+last_card.md
+twitter_push.log
+history/
+__pycache__/
+*.pyc
+.tmp*
